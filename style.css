@@ -1,0 +1,51 @@
+body {
+    background-color: lightgray;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+}
+
+h1 {
+    text-align: center;
+}
+
+div {
+    display: flex;
+    gap: 8px;
+    width: 400px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    background-color: #4a90d9;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:last-of-type {
+    background-color: #e74c3c;
+
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    width: 400px;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
